@@ -27,11 +27,34 @@ Happy Ending 프로젝트는 1920\*1080 사이즈 화면의 스토리텔링 게�
 
 <br/>
 
-## 👣 개발 일지
+## 👣 개발일지
+<details>
+  <summary>dailyco's 개발일지</summary>
+
+  * [[2020.09.21] Molecules 생성]()
+  * [[2020.09.25] Organisms 고민]()
+  * [[2020.09.26] Organisms 생성]()
+  * [[2020.09.27] Organisms 스타일]()
+  * [[2020.09.28] Atoms 스타일]()
+  * [[2020.09.30] Pages 생성, Font 적용]()
+  * [[2020.10.01] Pages 구현]()
+  * [[2020.10.02] Templates 스타일]()
+  * [[2020.10.04] SPA 라우팅]()
+  * [[2020.10.07] 상태관리]()
+  * [[2020.10.08] 에러 관리]()
+  * [[2020.10.11] 상태관리]()
+  * [[2020.10.13] Pages 스타일]()
+  * [[2020.10.18] 상태관리, 상태 변경 효과 구현]()
+  * [[2020.10.27] Pages 스타일, 애니메이션 적용]()
+  * [[2020.10.29] BGM 삽입, 여러 기능 추가]()
+  * [[2020.10.31] local storage 관리, 배포]()
+  * [[2020.11.03] 에러 관리, 프린트 기능]()
+</details>
+<details><summary>Alinew's 개발일지</summary></details>
 
 <br/>
 
-## 🤙🏻 개발 규칙
+## 🤙🏻 개발규칙
 - 그라운드 룰은 [Dev Rule](https://github.com/dailyco/happy-ending/wiki/🤙🏻-Dev-Rule) 을 따릅니다.
 - 코딩 컨베션은 [Convention](https://github.com/dailyco/happy-ending/wiki/✨-Convention) 을 따릅니다.
 <br/>
