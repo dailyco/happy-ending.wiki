@@ -6,7 +6,8 @@
 <br/>
 
 ### 🏗 Project Design
-[Atomic Design](https://github.com/dailyco/happy-ending/wiki/🏗-Atomic-Design)
+[Atomic Design][atomic-design-structure]
+[재사용성이 높은 컴포넌트][reusability-components]
 
 <br/>
 
@@ -32,6 +33,8 @@
 [summary]: https://github.com/dailyco/happy-ending/wiki
 [design]: https://app.zeplin.io/project/5f54e4ef65e81f48a04d1968/dashboard?sid=5f5c6d981106877aba5e5d90
 [publish]: https://dailyco.github.io/happy-ending/
+[atomic-design-structure]: https://github.com/dailyco/happy-ending/wiki/🏗-Atomic-Design
+[reusability-components]: https://github.com/dailyco/happy-ending/wiki/%F0%9F%A7%A9-%EC%9E%AC%EC%82%AC%EC%9A%A9%EC%84%B1%EC%9D%B4-%EB%86%92%EC%9D%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8
 [atomic-design]: https://github.com/dailyco/happy-ending/wiki/⚛️-Atomic-Design
 [dev-rule]: https://github.com/dailyco/happy-ending/wiki/🤙🏻-Dev-Rule
 [convention]: https://github.com/dailyco/happy-ending/wiki/✨-Convention
