@@ -1,15 +1,15 @@
 # 🥀 HAPPY ENDINGㅤ![version](https://img.shields.io/badge/version-v1.0.0-blue)
-스토리텔링 게임으로 죽음을 인식하여 삶을 고찰하는 서비스
-
-<br/>
-
-## 소개
 HAPPY ENDING 프로젝트는 죽음을 인식할 수 있는 경험을 제공하여 죽음불안을 낮춤으로써 스스로의 삶에 대해 생각하고 앞으로의 삶을 유의미하게 모낼 수 있게 삶의 마무리 과정을 체험하는 스토리텔링 게임 서비스를 제공합니다.
 
 <br/>
 
+## 소개
+Happy Ending 프로젝트는 1920\*1080 사이즈 화면의 스토리텔링 게임 서비스로 **재사용성이 높은 컴포넌트**와 **안정적인 상태 관리**를 목표로 하고 있습니다.
+
+<br/>
+
 ## 배포
-[https://dailyco.github.io/happy-ending/](https://dailyco.github.io/happy-ending/) (size: 1920\*1080)
+[https://dailyco.github.io/happy-ending/](https://dailyco.github.io/happy-ending/)
 
 <br/>
 
@@ -53,7 +53,8 @@ L happy-ending
 <br/>
 
 ## Atomic Design을 활용한 구조 설계
-
+- []() by [@dailyco](https://github.com/dailyco)
+- []() by [@dailyco](https://github.com/dailyco)
 <br/>
 
 ## 설치 가이드
