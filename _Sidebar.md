@@ -1,11 +1,32 @@
-# Menu
+### 🥀 Happy Ending
+[개요][summary]  
+[디자인][design]  
+[배포][publish]  
 
-[🏠 Home][home]  
-[🧚🏻‍♀️ Project spec][projectspecs]  
-[📝 Search&Study][searchstudy]  
-[👣 Dev log][devlogs]  
+<br/>
 
-[home]: https://github.com/dailyco/happy-ending/wiki/🏠-Home
-[projectspecs]: https://github.com/dailyco/happy-ending/wiki/🧚🏻‍♀️-Project-Spec
-[searchstudy]: https://github.com/dailyco/happy-ending/wiki/📝-Search-&-Study
-[devlogs]: https://github.com/dailyco/happy-ending/wiki/👣-Dev-log
+### 👨🏻‍🔧 Tech
+[Atomic Design][atomic-design]  
+
+<br/>
+
+### 📖 Process
+
+<br/>
+
+### 👣 Dev log
+
+<br/>
+
+### 🤙🏻 Rules
+[Dev Rule][dev-rule]  
+[Convention][convention]  
+
+<br/>
+
+[summary]: https://github.com/dailyco/happy-ending/wiki
+[design]: https://app.zeplin.io/project/5f54e4ef65e81f48a04d1968/dashboard?sid=5f5c6d981106877aba5e5d90
+[publish]: https://dailyco.github.io/happy-ending/
+[atomic-design]: https://github.com/dailyco/happy-ending/wiki/🏗-Atomic-Design
+[dev-rule]: https://github.com/dailyco/happy-ending/wiki/🤙🏻-Dev-Rule
+[convention]: https://github.com/dailyco/happy-ending/wiki/✨-Convention
