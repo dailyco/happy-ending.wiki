@@ -6,6 +6,9 @@
 <br/>
 
 ### 🏗 Project Design
+[Atomic Design](https://github.com/dailyco/happy-ending/wiki/🏗-Atomic-Design)
+
+<br/>
 
 ### 👨🏻‍🔧 Tech
 [Atomic Design][atomic-design]  
