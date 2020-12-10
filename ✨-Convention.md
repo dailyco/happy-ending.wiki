@@ -6,7 +6,7 @@
 - 여러 컴포넌트에서 import 하여 사용되는 파일명은 `Camel case`를 사용한다. (ex. useInputs.js)
 
 #### 2. 변수명
-- 변수명은 기본적으로 `camel-case`를 사용한다. (ex. className)
+- 변수명은 기본적으로 `Camel case`를 사용한다. (ex. className)
 - 가능한 명사를 사용한다.
 - 배열과 같이 여러개의 원소를 담는 경우 복수형 명사를 사용한다.
 
@@ -16,27 +16,31 @@
 <br/><br/>
 
 ### 📮 Commit Message
-*issue-number는 Github의 issue를 발급하고, 생성된 번호를 사용한다.*
+- issue-number는 Github의 issue를 발급하고, 생성된 번호를 사용한다.
+```
 - [Github issue message] [#{issue-number}]
   - [detail message/changes]
+```
 
 <br/><br/>
 
 ### ↲↳ Branching
-*branch는 `kebab-case`로 작성한다.*
+- branch는 `Kebab case`로 작성한다.
+- feature -> develop -> release -> master
+- Pull Request는 Merge 전 Reviewer의 approve가 필요하다.
+
+```
 - master
 - release
 - develop
   - [feature, fix, error(bug)]/{desc...}
-
-
-Pull Request는 Merge 전 Reviewer의 approve가 필요하다.
-feature -> develop -> master
+````
 
 <br/><br/>
 
 ### 👩🏻‍💻 Code
 - VS Code의 prettier extention을 활용한다.
+
 ```
 {
   printWidth: 200,
