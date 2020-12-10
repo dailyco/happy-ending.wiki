@@ -6,8 +6,8 @@
 <br/>
 
 ### 🏗 Project Design
-[Atomic Design][atomic-design-structure]
-[재사용성이 높은 컴포넌트][reusability-components]
+[Atomic Design][atomic-design-structure]  
+[재사용성이 높은 컴포넌트][reusability-components]  
 
 <br/>
 
