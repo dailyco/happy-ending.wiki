@@ -15,6 +15,7 @@ Happy Ending 프로젝트는 1920\*1080 사이즈 화면의 스토리텔링 게�
 
 ## 🏗 프로젝트 구조
 - [Atomic Design](https://github.com/dailyco/happy-ending/wiki/🏗-Atomic-Design)
+- [재사용성이 높은 컴포넌트](https://github.com/dailyco/happy-ending/wiki/%F0%9F%A7%A9-%EC%9E%AC%EC%82%AC%EC%9A%A9%EC%84%B1%EC%9D%B4-%EB%86%92%EC%9D%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8)
 
 <br/>
 
