@@ -31,6 +31,6 @@ Happy Ending 프로젝트는 1920\*1080 사이즈 화면의 스토리텔링 게�
 <br/>
 
 ## 🤙🏻 개발 규칙
-- [Dev Rule](https://github.com/dailyco/happy-ending/wiki/🤙🏻-Dev-Rule)
-- [Convention](https://github.com/dailyco/happy-ending/wiki/✨-Convention)
+- 그라운드 룰은 [Dev Rule](https://github.com/dailyco/happy-ending/wiki/🤙🏻-Dev-Rule) 을 따릅니다.
+- 코딩 컨베션은 [Convention](https://github.com/dailyco/happy-ending/wiki/✨-Convention) 을 따릅니다.
 <br/>
