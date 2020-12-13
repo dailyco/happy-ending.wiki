@@ -1,5 +1,5 @@
 ## 오늘의 목표
-- [x] Molecules Component 완성
+- Molecules Component 완성
 
 <br/>
 
