@@ -23,7 +23,7 @@
 * Change) GraveStone의 구성: TextField + Span + Span + TextArea  
   ⇒ 이에 따라 Atoms에 TextArea 추가 생성
 
-<img src="https://github.com/dailyco/happy-ending/blob/develop/src/assets/wiki/grave-stone.png" alt="grave-stone" width="600"><br/><br/>
+<img src="https://github.com/dailyco/happy-ending/blob/develop/src/assets/wiki/grave-stone.png" alt="grave-stone" width="500"><br/><br/>
 들어갈 내용이 여러 줄이 될 수 있다고 생각해서 TextArea로 변경
 <br/>
 
