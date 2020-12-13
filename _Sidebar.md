@@ -24,7 +24,8 @@
 <details>
   <summary>dailyco's 개발일지</summary>
 
-* [[2020.09.21] Molecules 생성](https://github.com/dailyco/happy-ending/wiki/👣-Dev-log---Molecules-생성-(2020.09.21))
+  * [[2020.09.21] Molecules 생성](https://github.com/dailyco/happy-ending/wiki/👣-Dev-log---Molecules-생성-(2020.09.21))
+  * [[2020.09.25] Organisms 고민](https://github.com/dailyco/happy-ending/wiki/👣-Dev-log---Organisms-고민-(2020.09.25))
 </details>
 <details><summary>Alinew's 개발일지</summary></details>
 
