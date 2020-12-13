@@ -1,9 +1,4 @@
-## 오늘의 목표
-- Molecules Component 완성
-
-<br/>
-
-## 오늘 한 일
+## 오늘의 목표 & 오늘 한 일
 - [x] Atoms component에서 잘못된 부분 (버그) 수정
 - [x] Molecules/Items.js 완성
 - [x] Molecules/Info.js 완성
