@@ -35,7 +35,7 @@ Happy Ending 프로젝트는 1920\*1080 사이즈 화면의 스토리텔링 게�
   * [[2020.09.21] Molecules 생성](https://github.com/dailyco/happy-ending/wiki/👣-Dev-log---Molecules-생성-(2020.09.21))
   * [[2020.09.25] Organisms 고민](https://github.com/dailyco/happy-ending/wiki/👣-Dev-log---Organisms-고민-(2020.09.25))
   * [[2020.09.26] Organisms 생성](https://github.com/dailyco/happy-ending/wiki/👣-Dev-log---Organisms-생성-(2020.09.26))
-  * [[2020.09.27] Organisms 스타일]()
+  * [[2020.09.27] Organisms 스타일](https://github.com/dailyco/happy-ending/wiki/👣-Dev-log---Organisms-스타일-(2020.09.27))
   * [[2020.09.28] Atoms 스타일]()
   * [[2020.09.30] Pages 생성, Font 적용]()
   * [[2020.10.01] Pages 구현]()
