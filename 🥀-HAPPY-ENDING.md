@@ -1,4 +1,4 @@
-# 🥀 HAPPY ENDINGㅤ![version](https://img.shields.io/badge/version-v1.0.0-blue)
+![version](https://img.shields.io/badge/version-v1.0.0-blue)
 HAPPY ENDING 프로젝트는 죽음을 인식할 수 있는 경험을 제공하여 죽음불안을 낮춤으로써 스스로의 삶에 대해 생각하고 앞으로의 삶을 유의미하게 모낼 수 있게 삶의 마무리 과정을 체험하는 스토리텔링 게임 서비스를 제공합니다.
 
 <br/>
