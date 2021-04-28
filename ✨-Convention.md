@@ -1,5 +1,3 @@
-## Convetion
-
 ### 🏷 Naming
 #### 1. 파일명
 - 컴포넌트의 파일명은 기본적으로 `Pascal case`를 사용한다. (ex. H3.js, Button.js)
