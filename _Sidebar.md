@@ -1,4 +1,4 @@
-### 🥀 Happy Ending
+## 🥀 Happy Ending
 [개요][summary]  
 [디자인][design]  
 [배포][publish]  
